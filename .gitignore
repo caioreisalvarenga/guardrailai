@@ -13,3 +13,4 @@ Thumbs.db
 dashboard/.env
 gateway-node/.env
 NUL
+*.tsbuildinfo
