@@ -1,0 +1,5 @@
+[
+  "tests/test_fallback.py::test_read_non_critical_returns_degraded_response",
+  "tests/test_fallback.py::test_timeout_read_can_use_direct_fallback",
+  "tests/test_fallback.py::test_write_is_rejected"
+]
